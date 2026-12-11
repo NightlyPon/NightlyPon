@@ -1,16 +1,23 @@
-## Hi there 👋
+## About me🖤
+Hii! My name is Nightly or Night
+- She/Her
+- Brazil
+- Artist
+- Writer
 
-<!--
-**NightlyPon/NightlyPon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## My interests🌻
+- Marvel
+- Dandy's World
+- Sanrio
+- Dragon Adventures
+- Cult Of The Lamb
+- Pokemon
 
-Here are some ideas to get you started:
+## Fav characters🍰
+- Jeff The Land Shark, Gorr, The God Butcher, Rocket Raccoon, Cinnamoroll, Astro Novalite, The Lamb, Giratina
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Social Medias🍋
+- Twitter: https://x.com/nightlyponpon
+- Strawpage: https://nightfandoms.straw.page/
+- Tumblr: https://www.tumblr.com/nightlypon
+- AO3: https://archiveofourown.org/users/NightFandoms
